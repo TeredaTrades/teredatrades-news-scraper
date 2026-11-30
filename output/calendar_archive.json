@@ -1,29 +1,5 @@
 [
   {
-    "title": "RBA Assist Gov Hunter Speaks",
-    "country": "AUD",
-    "date": "2026-11-08T17:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "CPI y/y",
-    "country": "CNY",
-    "date": "2026-11-08T20:30:00-05:00",
-    "impact": "Low",
-    "forecast": "0.8%",
-    "previous": "0.9%"
-  },
-  {
-    "title": "PPI y/y",
-    "country": "CNY",
-    "date": "2026-11-08T20:30:00-05:00",
-    "impact": "Low",
-    "forecast": "5.3%",
-    "previous": "5.0%"
-  },
-  {
     "title": "Leading Indicators",
     "country": "JPY",
     "date": "2026-11-09T00:00:00-05:00",
@@ -2907,6 +2883,14 @@
     "title": "Net Lending to Individuals m/m",
     "country": "GBP",
     "date": "2026-11-30T04:30:00-05:00",
+    "impact": "Low",
+    "forecast": "5.6B",
+    "previous": "5.8B"
+  },
+  {
+    "title": "Net Lending to Individuals m/m",
+    "country": "GBP",
+    "date": "2026-11-30T04:32:00-05:00",
     "impact": "Low",
     "forecast": "5.6B",
     "previous": "5.8B"
