@@ -1,32 +1,68 @@
 {
-  "updated_at": "2026-12-01T03:52:54.642572+00:00",
-  "count": 18,
+  "updated_at": "2026-12-01T22:20:00.400789+00:00",
+  "count": 21,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Microsoft on Outlook issue in US: service restored to healthy state and problem resolved",
+      "title": "FinancialJuice: Emirates Global Aluminum anticipates full operational capacity restoration at smelter during Q1 2027 - Emirati state news agency",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9873785/Microsoft-on-Outlook-issue-in-US-service-restored-to-healthy-state-and-problem-resolved.aspx?xy=rss",
-      "published": "2026-12-01T02:17:45+00:00",
+      "link": "https://www.financialjuice.com/News/9875279/Emirates-Global-Aluminum-anticipates-full-operational-capacity-restoration-at-smelter-during-Q1-2027---Emirati-state-news-agency.aspx?xy=rss",
+      "published": "2026-12-01T22:10:53+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: China finance ministry auctions 2-month deposits at 1.35% yield: statement",
+      "title": "FinancialJuice: Emirates Global Aluminum restores 75% of operations at Al-Taweelah alumina smelter impacted after Iranian strike in March: Emirati state news agency",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9873685/China-finance-ministry-auctions-2-month-deposits-at-135-yield-statement.aspx?xy=rss",
-      "published": "2026-12-01T01:40:54+00:00",
+      "link": "https://www.financialjuice.com/News/9875278/Emirates-Global-Aluminum-restores-75-of-operations-at-Al-Taweelah-alumina-smelter-impacted-after-Iranian-strike-in-March-Emirati-state-news-agency.aspx?xy=rss",
+      "published": "2026-12-01T22:10:53+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Microsoft: some users in the US might experience mail flow delays in Outlook",
+      "title": "FinancialJuice: Bannon: Lutnick must answer for multiple issues, including Nvidia",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9873684/Microsoft-some-users-in-the-US-might-experience-mail-flow-delays-in-Outlook.aspx?xy=rss",
-      "published": "2026-12-01T01:39:48+00:00",
+      "link": "https://www.financialjuice.com/News/9875277/Bannon-Lutnick-must-answer-for-multiple-issues-including-Nvidia.aspx?xy=rss",
+      "published": "2026-12-01T22:04:09+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Macron: Waiting for clarification from the US on security questions surrounding Nvidia CEO Huang - Politico. $NVDA",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9875246/Macron-Waiting-for-clarification-from-the-US-on-security-questions-surrounding-Nvidia-CEO-Huang---Politico-NVDA.aspx?xy=rss",
+      "published": "2026-12-01T21:43:11+00:00",
+      "score": 1
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "published": "2026-12-01T21:00:00+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: MOC Imbalance",
+      "summary": "S&amp;P 500: +614 mln<br />Nasdaq 100: +34 mln<br />Dow 30: +409 mln<br />Mag 7: +211 mln",
+      "link": "https://www.financialjuice.com/News/9875188/MOC-Imbalance.aspx?xy=rss",
+      "published": "2026-12-01T20:50:39+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Emirates Global Aluminium restores 75% of operations at Al-Taweelah alumina refinery impacted after Iranian strike in March - Emirati State News Agency",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9875182/Emirates-Global-Aluminium-restores-75-of-operations-at-Al-Taweelah-alumina-refinery-impacted-after-Iranian-strike-in-March---Emirati-State-News-Agency.aspx?xy=rss",
+      "published": "2026-12-01T20:40:55+00:00",
       "score": 1
     },
     {
@@ -153,15 +189,6 @@
       "summary": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
       "published": "2026-10-08T20:30:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "published": "2026-10-07T18:00:00+00:00",
       "score": 1
     }
   ],
