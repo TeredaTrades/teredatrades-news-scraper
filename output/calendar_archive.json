@@ -1,205 +1,5 @@
 [
   {
-    "title": "Leading Indicators",
-    "country": "JPY",
-    "date": "2026-11-09T00:00:00-05:00",
-    "impact": "Low",
-    "forecast": "116.7%",
-    "previous": "118.0%"
-  },
-  {
-    "title": "German Trade Balance",
-    "country": "EUR",
-    "date": "2026-11-09T02:00:00-05:00",
-    "impact": "Low",
-    "forecast": "19.2B",
-    "previous": "19.5B"
-  },
-  {
-    "title": "M2 Money Supply y/y",
-    "country": "CNY",
-    "date": "2026-11-09T04:03:00-05:00",
-    "impact": "Low",
-    "forecast": "7.3%",
-    "previous": "7.2%"
-  },
-  {
-    "title": "New Loans",
-    "country": "CNY",
-    "date": "2026-11-09T04:03:00-05:00",
-    "impact": "Low",
-    "forecast": "80B",
-    "previous": "1080B"
-  },
-  {
-    "title": "Sentix Investor Confidence",
-    "country": "EUR",
-    "date": "2026-11-09T04:30:00-05:00",
-    "impact": "Low",
-    "forecast": "2.1",
-    "previous": "2.7"
-  },
-  {
-    "title": "G7 Meetings",
-    "country": "All",
-    "date": "2026-11-09T04:45:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "ECOFIN Meetings",
-    "country": "EUR",
-    "date": "2026-11-09T05:15:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Eurogroup Meetings",
-    "country": "EUR",
-    "date": "2026-11-09T05:15:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "FOMC Member Bowman Speaks",
-    "country": "USD",
-    "date": "2026-11-09T08:40:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Final Wholesale Inventories m/m",
-    "country": "USD",
-    "date": "2026-11-09T10:00:00-05:00",
-    "impact": "Low",
-    "forecast": "0.6%",
-    "previous": "0.6%"
-  },
-  {
-    "title": "FOMC Member Goolsbee Speaks",
-    "country": "USD",
-    "date": "2026-11-09T10:00:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "FOMC Member Barkin Speaks",
-    "country": "USD",
-    "date": "2026-11-09T12:15:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "BOE Gov Bailey Speaks",
-    "country": "GBP",
-    "date": "2026-11-09T12:25:00-05:00",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Westpac Consumer Sentiment",
-    "country": "AUD",
-    "date": "2026-11-09T18:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-4.7%"
-  },
-  {
-    "title": "Household Spending y/y",
-    "country": "JPY",
-    "date": "2026-11-09T18:30:00-05:00",
-    "impact": "Low",
-    "forecast": "-3.1%",
-    "previous": "-3.1%"
-  },
-  {
-    "title": "Bank Lending y/y",
-    "country": "JPY",
-    "date": "2026-11-09T18:50:00-05:00",
-    "impact": "Low",
-    "forecast": "5.4%",
-    "previous": "5.3%"
-  },
-  {
-    "title": "BOJ Summary of Opinions",
-    "country": "JPY",
-    "date": "2026-11-09T18:50:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Current Account",
-    "country": "JPY",
-    "date": "2026-11-09T18:50:00-05:00",
-    "impact": "Low",
-    "forecast": "2.81T",
-    "previous": "2.98T"
-  },
-  {
-    "title": "BRC Retail Sales Monitor y/y",
-    "country": "GBP",
-    "date": "2026-11-09T19:01:00-05:00",
-    "impact": "Low",
-    "forecast": "1.2%",
-    "previous": "1.0%"
-  },
-  {
-    "title": "NAB Business Confidence",
-    "country": "AUD",
-    "date": "2026-11-09T19:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-13"
-  },
-  {
-    "title": "USD-Denominated Trade Balance",
-    "country": "CNY",
-    "date": "2026-11-09T21:32:00-05:00",
-    "impact": "Low",
-    "forecast": "126.5B",
-    "previous": "133.5B"
-  },
-  {
-    "title": "Trade Balance",
-    "country": "CNY",
-    "date": "2026-11-09T21:33:00-05:00",
-    "impact": "Low",
-    "forecast": "855B",
-    "previous": "906B"
-  },
-  {
-    "title": "Trade Balance",
-    "country": "CNY",
-    "date": "2026-11-09T22:03:00-05:00",
-    "impact": "Low",
-    "forecast": "855B",
-    "previous": "906B"
-  },
-  {
-    "title": "USD-Denominated Trade Balance",
-    "country": "CNY",
-    "date": "2026-11-09T22:04:00-05:00",
-    "impact": "Low",
-    "forecast": "126.5B",
-    "previous": "133.5B"
-  },
-  {
-    "title": "30-y Bond Auction",
-    "country": "JPY",
-    "date": "2026-11-09T22:35:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "4.11|3.9"
-  },
-  {
     "title": "Economy Watchers Sentiment",
     "country": "JPY",
     "date": "2026-11-10T00:00:00-05:00",
@@ -2736,6 +2536,14 @@
     "previous": ""
   },
   {
+    "title": "Spanish Parliamentary Election",
+    "country": "EUR",
+    "date": "2026-11-29T06:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+  },
+  {
     "title": "Prelim Industrial Production m/m",
     "country": "JPY",
     "date": "2026-11-29T18:50:00-05:00",
@@ -2948,7 +2756,7 @@
     "country": "JPY",
     "date": "2026-11-30T18:50:00-05:00",
     "impact": "Low",
-    "forecast": "4.3%",
+    "forecast": "4.2%",
     "previous": "1.6%"
   },
   {
@@ -2956,7 +2764,7 @@
     "country": "GBP",
     "date": "2026-11-30T19:01:00-05:00",
     "impact": "Low",
-    "forecast": "2.4%",
+    "forecast": "2.3%",
     "previous": "2.1%"
   },
   {
@@ -2964,7 +2772,7 @@
     "country": "AUD",
     "date": "2026-11-30T19:30:00-05:00",
     "impact": "Low",
-    "forecast": "-3.7%",
+    "forecast": "-3.8%",
     "previous": "5.1%"
   },
   {
@@ -2972,7 +2780,7 @@
     "country": "AUD",
     "date": "2026-11-30T19:30:00-05:00",
     "impact": "Low",
-    "forecast": "-25.2B",
+    "forecast": "-25.5B",
     "previous": "-27.2B"
   },
   {
@@ -2988,7 +2796,7 @@
     "country": "CNY",
     "date": "2026-11-30T20:45:00-05:00",
     "impact": "Low",
-    "forecast": "51.5",
+    "forecast": "51.4",
     "previous": "52.0"
   },
   {
@@ -3012,7 +2820,7 @@
     "country": "CHF",
     "date": "2026-12-01T02:30:00-05:00",
     "impact": "Low",
-    "forecast": "1.3%",
+    "forecast": "1.8%",
     "previous": "1.6%"
   },
   {
@@ -3036,7 +2844,7 @@
     "country": "CHF",
     "date": "2026-12-01T03:30:00-05:00",
     "impact": "Low",
-    "forecast": "56.4",
+    "forecast": "56.2",
     "previous": "56.7"
   },
   {
@@ -3044,7 +2852,7 @@
     "country": "EUR",
     "date": "2026-12-01T03:45:00-05:00",
     "impact": "Low",
-    "forecast": "49.9",
+    "forecast": "50.0",
     "previous": "49.4"
   },
   {
@@ -3052,7 +2860,7 @@
     "country": "EUR",
     "date": "2026-12-01T03:50:00-05:00",
     "impact": "Low",
-    "forecast": "48.0",
+    "forecast": "47.9",
     "previous": "47.9"
   },
   {
@@ -3132,7 +2940,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "55.2",
+    "forecast": "55.0",
     "previous": "55.5"
   },
   {
@@ -3140,7 +2948,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "7.49M",
+    "forecast": "7.44M",
     "previous": "7.52M"
   },
   {
@@ -3148,7 +2956,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "0.8%",
+    "forecast": "0.7%",
     "previous": "-1.9%"
   },
   {
@@ -3164,7 +2972,7 @@
     "country": "USD",
     "date": "2026-12-01T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "71.1",
+    "forecast": "71.4",
     "previous": "75.2"
   },
   {
@@ -3180,7 +2988,7 @@
     "country": "USD",
     "date": "2026-12-01T10:15:00-05:00",
     "impact": "Low",
-    "forecast": "15.7M",
+    "forecast": "15.8M",
     "previous": "15.5M"
   },
   {
@@ -3212,7 +3020,7 @@
     "country": "NZD",
     "date": "2026-12-01T16:45:00-05:00",
     "impact": "Low",
-    "forecast": "3.5%",
+    "forecast": "3.1%",
     "previous": "-9.0%"
   },
   {
@@ -3236,7 +3044,7 @@
     "country": "JPY",
     "date": "2026-12-02T00:00:00-05:00",
     "impact": "Low",
-    "forecast": "34.7",
+    "forecast": "34.6",
     "previous": "35.0"
   },
   {
@@ -3244,7 +3052,7 @@
     "country": "CHF",
     "date": "2026-12-02T02:30:00-05:00",
     "impact": "High",
-    "forecast": "-0.3%",
+    "forecast": "-0.2%",
     "previous": "0.2%"
   },
   {
@@ -3260,7 +3068,7 @@
     "country": "EUR",
     "date": "2026-12-02T03:00:00-05:00",
     "impact": "Low",
-    "forecast": "-4.8K",
+    "forecast": "14.2K",
     "previous": "43.1K"
   },
   {
@@ -3324,7 +3132,7 @@
     "country": "AUD",
     "date": "2026-12-02T19:30:00-05:00",
     "impact": "Low",
-    "forecast": "1.52B",
+    "forecast": "1.55B",
     "previous": "2.83B"
   },
   {
@@ -3332,7 +3140,7 @@
     "country": "CNY",
     "date": "2026-12-02T20:45:00-05:00",
     "impact": "Low",
-    "forecast": "50.5",
+    "forecast": "50.7",
     "previous": "50.8"
   },
   {
@@ -3348,7 +3156,7 @@
     "country": "EUR",
     "date": "2026-12-03T03:15:00-05:00",
     "impact": "Low",
-    "forecast": "56.0",
+    "forecast": "56.1",
     "previous": "57.2"
   },
   {
@@ -3356,7 +3164,7 @@
     "country": "EUR",
     "date": "2026-12-03T03:45:00-05:00",
     "impact": "Low",
-    "forecast": "51.6",
+    "forecast": "51.8",
     "previous": "52.0"
   },
   {
@@ -3404,7 +3212,7 @@
     "country": "EUR",
     "date": "2026-12-03T05:00:00-05:00",
     "impact": "Low",
-    "forecast": "1.4%",
+    "forecast": "1.5%",
     "previous": "2.5%"
   },
   {
@@ -3428,7 +3236,7 @@
     "country": "CAD",
     "date": "2026-12-03T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "1.1%",
+    "forecast": "-0.3%",
     "previous": "1.0%"
   },
   {
@@ -3436,7 +3244,7 @@
     "country": "USD",
     "date": "2026-12-03T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "188K",
+    "forecast": "190K",
     "previous": "189K"
   },
   {
@@ -3444,7 +3252,7 @@
     "country": "USD",
     "date": "2026-12-03T09:45:00-05:00",
     "impact": "Low",
-    "forecast": "54.7",
+    "forecast": "54.8",
     "previous": "54.7"
   },
   {
@@ -3476,7 +3284,7 @@
     "country": "EUR",
     "date": "2026-12-04T02:45:00-05:00",
     "impact": "Low",
-    "forecast": "0.3%",
+    "forecast": "0.2%",
     "previous": "-0.5%"
   },
   {
@@ -3484,7 +3292,7 @@
     "country": "GBP",
     "date": "2026-12-04T04:30:00-05:00",
     "impact": "Low",
-    "forecast": "44.3",
+    "forecast": "44.2",
     "previous": "43.6"
   },
   {
@@ -3500,7 +3308,7 @@
     "country": "EUR",
     "date": "2026-12-04T05:00:00-05:00",
     "impact": "Low",
-    "forecast": "0.4%",
+    "forecast": "0.3%",
     "previous": "-0.7%"
   },
   {
@@ -3508,7 +3316,7 @@
     "country": "CAD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "20.3K",
+    "forecast": "19.2K",
     "previous": "-4.7K"
   },
   {
@@ -3532,7 +3340,7 @@
     "country": "USD",
     "date": "2026-12-04T08:30:00-05:00",
     "impact": "High",
-    "forecast": "92K",
+    "forecast": "94K",
     "previous": "165K"
   },
   {
@@ -3542,6 +3350,14 @@
     "impact": "High",
     "forecast": "4.1%",
     "previous": "4.1%"
+  },
+  {
+    "title": "German Buba President Nagel Speaks",
+    "country": "EUR",
+    "date": "2026-12-04T09:30:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": ""
   },
   {
     "title": "Ivey PMI",
@@ -3556,7 +3372,7 @@
     "country": "USD",
     "date": "2026-12-04T10:00:00-05:00",
     "impact": "Medium",
-    "forecast": "53.1",
+    "forecast": "53.4",
     "previous": "51.0"
   },
   {
