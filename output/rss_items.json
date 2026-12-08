@@ -1,78 +1,60 @@
 {
-  "updated_at": "2026-12-07T16:03:55.822262+00:00",
-  "count": 23,
+  "updated_at": "2026-12-08T05:03:01.154118+00:00",
+  "count": 21,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: NY Fed: November expectation of future job loss highest since March 2025",
+      "title": "FinancialJuice: Meta introduces scam alert feature for WhatsApp to warn of potential fraud",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9883233/NY-Fed-November-expectation-of-future-job-loss-highest-since-March-2025.aspx?xy=rss",
-      "published": "2026-12-07T16:01:47+00:00",
+      "link": "https://www.financialjuice.com/News/9884297/Meta-introduces-scam-alert-feature-for-WhatsApp-to-warn-of-potential-fraud.aspx?xy=rss",
+      "published": "2026-12-08T05:01:11+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: NY Fed: November survey finds mixed views on current, future financial situations.",
+      "title": "FinancialJuice: Silicon Labs launches find ecosystem solutions with certification for Apple Find My, plans support for Google's Find Hub",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9883231/NY-Fed-November-survey-finds-mixed-views-on-current-future-financial-situations.aspx?xy=rss",
-      "published": "2026-12-07T16:01:36+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed: In November, survey finds more pessimism about current, future credit access.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883230/NY-Fed-In-November-survey-finds-more-pessimism-about-current-future-credit-access.aspx?xy=rss",
-      "published": "2026-12-07T16:01:27+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed: In November, household expectations the jobless rate would be higher a year from now eased from October.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883229/NY-Fed-In-November-household-expectations-the-jobless-rate-would-be-higher-a-year-from-now-eased-from-October.aspx?xy=rss",
-      "published": "2026-12-07T16:01:17+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed: Perceived chance of job loss rises, expected quits drop.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883228/NY-Fed-Perceived-chance-of-job-loss-rises-expected-quits-drop.aspx?xy=rss",
-      "published": "2026-12-07T16:00:57+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed: Households say finances deteriorated in last year.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883227/NY-Fed-Households-say-finances-deteriorated-in-last-year.aspx?xy=rss",
-      "published": "2026-12-07T16:00:48+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed: US 3-Yr infl. expectations 3.2% in Nov., down from 3.3%.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883226/NY-Fed-US-3-Yr-infl-expectations-32-in-Nov-down-from-33.aspx?xy=rss",
-      "published": "2026-12-07T16:00:40+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NY Fed 1 Yr Inflation Expectations Actual 3.49% (Forecast 3.7%, Previous 3.91%)",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9883221/NY-Fed-1-Yr-Inflation-Expectations-Actual-349-Forecast-37-Previous-391.aspx?xy=rss",
-      "published": "2026-12-07T16:00:00+00:00",
+      "link": "https://www.financialjuice.com/News/9884296/Silicon-Labs-launches-find-ecosystem-solutions-with-certification-for-Apple-Find-My-plans-support-for-Googles-Find-Hub.aspx?xy=rss",
+      "published": "2026-12-08T05:01:04+00:00",
       "score": 2
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Current inflation is neither margin-driven nor wage-driven",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9884293/Current-inflation-is-neither-margin-driven-nor-wage-driven.aspx?xy=rss",
+      "published": "2026-12-08T05:01:01+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: RBA Governor Bullock: board only mulled keeping rates steady today",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9884277/RBA-Governor-Bullock-board-only-mulled-keeping-rates-steady-today.aspx?xy=rss",
+      "published": "2026-12-08T04:59:25+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: RBA Governor Bullock: want to ensure inflation declines sustainably",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9884271/RBA-Governor-Bullock-want-to-ensure-inflation-declines-sustainably.aspx?xy=rss",
+      "published": "2026-12-08T04:58:49+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Joard considers keeping rates steady today",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9884270/Joard-considers-keeping-rates-steady-today.aspx?xy=rss",
+      "published": "2026-12-08T04:58:49+00:00",
+      "score": 1
     },
     {
       "source": "Federal Reserve",
