@@ -1,114 +1,51 @@
 {
-  "updated_at": "2026-12-09T14:56:07.491984+00:00",
-  "count": 27,
+  "updated_at": "2026-12-10T05:32:57.459994+00:00",
+  "count": 19,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BoC: Economy has proven resilient while inflation is too high and cost pressures are still elevated.",
+      "title": "FinancialJuice: Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9886870/BoC-Economy-has-proven-resilient-while-inflation-is-too-high-and-cost-pressures-are-still-elevated.aspx?xy=rss",
-      "published": "2026-12-09T14:46:51+00:00",
+      "link": "https://www.financialjuice.com/News/9887676/Japan-Nov-domestic-corporate-goods-price-inflation-rises-06-mm-BoJ-Poll-04.aspx?xy=rss",
+      "published": "2026-12-09T23:50:06+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BoC: Rate hike removes stimulus that the economy previously needed and reduces the risk that cost pressures spread broadly and become persistent inflation.",
+      "title": "FinancialJuice: Hong Kong Monetary Authority hikes base rate 25 basis points to 4.50%, matching US Federal Reserve move",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9886869/BoC-Rate-hike-removes-stimulus-that-the-economy-previously-needed-and-reduces-the-risk-that-cost-pressures-spread-broadly-and-become-persistent-inflation.aspx?xy=rss",
-      "published": "2026-12-09T14:46:36+00:00",
+      "link": "https://www.financialjuice.com/News/9887630/Hong-Kong-Monetary-Authority-hikes-base-rate-25-basis-points-to-450-matching-US-Federal-Reserve-move.aspx?xy=rss",
+      "published": "2026-12-09T23:30:29+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BoC: Lower energy prices have improved near-term outlook for inflation.",
+      "title": "FinancialJuice: S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9886867/BoC-Lower-energy-prices-have-improved-near-term-outlook-for-inflation.aspx?xy=rss",
-      "published": "2026-12-09T14:46:17+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: BoC: Elevated producer and import price inflation is expected to put upward pressure on consumer prices in the months ahead.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886866/BoC-Elevated-producer-and-import-price-inflation-is-expected-to-put-upward-pressure-on-consumer-prices-in-the-months-ahead.aspx?xy=rss",
-      "published": "2026-12-09T14:46:11+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: BoC's Gov. Macklem: inflation is too high and growth has rebounded more than expected this year.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886862/BoCs-Gov-Macklem-inflation-is-too-high-and-growth-has-rebounded-more-than-expected-this-year.aspx?xy=rss",
-      "published": "2026-12-09T14:45:36+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: BoC: Lower oil prices have improved near-term inflation outlook.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886859/BoC-Lower-oil-prices-have-improved-near-term-inflation-outlook.aspx?xy=rss",
-      "published": "2026-12-09T14:45:18+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: NVIDIA on track to file 10-Q by the 5:30 PM deadline - Semafor. $NVDA",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886857/NVIDIA-on-track-to-file-10-Q-by-the-530-PM-deadline---Semafor-NVDA.aspx?xy=rss",
-      "published": "2026-12-09T14:37:31+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Salesforce: Google Cloud and Salesforce launch GeminiForce, $CRM $GOOGL",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886850/Salesforce-Google-Cloud-and-Salesforce-launch-GeminiForce-CRM-GOOGL.aspx?xy=rss",
-      "published": "2026-12-09T14:32:04+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: MOO Imbalance",
-      "summary": "S&amp;P 500: -50 mln<br />Nasdaq 100: -43 mln<br />Dow 30: +15 mln<br />Mag 7: -54 mln",
-      "link": "https://www.financialjuice.com/News/9886849/MOO-Imbalance.aspx?xy=rss",
-      "published": "2026-12-09T14:30:35+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Google teases new AI 'minis' to handle recurring business tasks. $GOOGL",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886848/Google-teases-new-AI-minis-to-handle-recurring-business-tasks-GOOGL.aspx?xy=rss",
-      "published": "2026-12-09T14:30:26+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: German Transport Minister: We see a good chance of European agreement on Tesla self-driving approval. $TSLA",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886840/German-Transport-Minister-We-see-a-good-chance-of-European-agreement-on-Tesla-self-driving-approval-TSLA.aspx?xy=rss",
-      "published": "2026-12-09T14:21:55+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Goldman Sachs: We Expect Inflation to Fall Substantially in 2027 as the Effects of Tariffs, the Energy Shock, and AI Price Pressures Fade, Which Should Lead the FOMC to Stop Hiking and Eventually Pivot to Rate Cuts - FJElite",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9886819/Goldman-Sachs-We-Expect-Inflation-to-Fall-Substantially-in-2027-as-the-Effects-of-Tariffs-the-Energy-Shock-and-AI-Price-Pressures-Fade-Which-Should-Lead-the-FOMC-to-Stop-Hiking-and-Eventually-Pivot-to-Rate-Cuts---FJElite.aspx?xy=rss",
-      "published": "2026-12-09T14:08:12+00:00",
+      "link": "https://www.financialjuice.com/News/9887609/SP-500-futures-gain-004-Nasdaq-futures-advance-06-as-Nvidia-Broadcom-rise-after-bell.aspx?xy=rss",
+      "published": "2026-12-09T23:00:58+00:00",
       "score": 3
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published": "2026-12-09T19:00:00+00:00",
+      "score": 2
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published": "2026-12-09T19:00:00+00:00",
+      "score": 2
     },
     {
       "source": "Federal Reserve",
@@ -234,15 +171,6 @@
       "summary": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
       "published": "2026-10-16T15:00:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-      "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-      "published": "2026-10-09T14:00:00+00:00",
       "score": 1
     }
   ],
