@@ -1,157 +1,5 @@
 [
   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date": "2026-11-24T02:02:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-4.3%"
-  },
-  {
-    "title": "German ifo Business Climate",
-    "country": "EUR",
-    "date": "2026-11-24T04:00:00-05:00",
-    "impact": "Low",
-    "forecast": "90.5",
-    "previous": "90.2"
-  },
-  {
-    "title": "CBI Realized Sales",
-    "country": "GBP",
-    "date": "2026-11-24T06:00:00-05:00",
-    "impact": "Low",
-    "forecast": "-27",
-    "previous": "-10"
-  },
-  {
-    "title": "MPC Member Greene Speaks",
-    "country": "GBP",
-    "date": "2026-11-24T07:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "ADP Weekly Employment Change",
-    "country": "USD",
-    "date": "2026-11-24T08:15:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "23.8K"
-  },
-  {
-    "title": "CB Leading Index m/m",
-    "country": "CNY",
-    "date": "2026-11-24T08:51:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-0.1%"
-  },
-  {
-    "title": "CB Leading Index m/m",
-    "country": "CNY",
-    "date": "2026-11-24T09:00:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-0.1%"
-  },
-  {
-    "title": "Belgian NBB Business Climate",
-    "country": "EUR",
-    "date": "2026-11-24T09:00:00-05:00",
-    "impact": "Low",
-    "forecast": "-9.4",
-    "previous": "-9.8"
-  },
-  {
-    "title": "HPI m/m",
-    "country": "USD",
-    "date": "2026-11-24T09:00:00-05:00",
-    "impact": "Low",
-    "forecast": "0.2%",
-    "previous": "0.3%"
-  },
-  {
-    "title": "S&P/CS Composite-20 HPI y/y",
-    "country": "USD",
-    "date": "2026-11-24T09:00:00-05:00",
-    "impact": "Low",
-    "forecast": "2.7%",
-    "previous": "2.7%"
-  },
-  {
-    "title": "CB Consumer Confidence",
-    "country": "USD",
-    "date": "2026-11-24T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "92.4",
-    "previous": "91.7"
-  },
-  {
-    "title": "Richmond Manufacturing Index",
-    "country": "USD",
-    "date": "2026-11-24T10:00:00-05:00",
-    "impact": "Low",
-    "forecast": "-2",
-    "previous": "-2"
-  },
-  {
-    "title": "BOC Gov Macklem Speaks",
-    "country": "CAD",
-    "date": "2026-11-24T12:25:00-05:00",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "API Weekly Statistical Bulletin",
-    "country": "USD",
-    "date": "2026-11-24T16:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "SPPI y/y",
-    "country": "JPY",
-    "date": "2026-11-24T18:50:00-05:00",
-    "impact": "Low",
-    "forecast": "3.6%",
-    "previous": "3.7%"
-  },
-  {
-    "title": "CPI m/m",
-    "country": "AUD",
-    "date": "2026-11-24T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.4%",
-    "previous": "0.8%"
-  },
-  {
-    "title": "CPI y/y",
-    "country": "AUD",
-    "date": "2026-11-24T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "4.7%",
-    "previous": "4.3%"
-  },
-  {
-    "title": "Trimmed Mean CPI m/m",
-    "country": "AUD",
-    "date": "2026-11-24T19:30:00-05:00",
-    "impact": "High",
-    "forecast": "0.3%",
-    "previous": "0.3%"
-  },
-  {
-    "title": "Construction Work Done q/q",
-    "country": "AUD",
-    "date": "2026-11-24T19:30:00-05:00",
-    "impact": "Low",
-    "forecast": "0.8%",
-    "previous": "-2.1%"
-  },
-  {
     "title": "BOJ Core CPI y/y",
     "country": "JPY",
     "date": "2026-11-25T00:00:00-05:00",
@@ -2792,6 +2640,14 @@
     "previous": "-0.77T"
   },
   {
+    "title": "MI Leading Index m/m",
+    "country": "AUD",
+    "date": "2026-12-15T19:02:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "0.0%"
+  },
+  {
     "title": "Flash Manufacturing PMI",
     "country": "JPY",
     "date": "2026-12-15T19:30:00-05:00",
@@ -2996,7 +2852,7 @@
     "country": "USD",
     "date": "2026-12-16T09:45:00-05:00",
     "impact": "Low",
-    "forecast": "54.4",
+    "forecast": "54.5",
     "previous": "54.7"
   },
   {
@@ -3012,7 +2868,7 @@
     "country": "USD",
     "date": "2026-12-16T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "26",
+    "forecast": "25",
     "previous": "25"
   },
   {
@@ -3120,6 +2976,14 @@
     "previous": "4.00%"
   },
   {
+    "title": "BOE Inflation Letter",
+    "country": "GBP",
+    "date": "2026-12-17T07:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": ""
+  },
+  {
     "title": "Main Refinancing Rate",
     "country": "EUR",
     "date": "2026-12-17T08:15:00-05:00",
@@ -3156,7 +3020,7 @@
     "country": "CAD",
     "date": "2026-12-17T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-0.1%",
     "previous": "-0.2%"
   },
   {
@@ -3220,7 +3084,7 @@
     "country": "USD",
     "date": "2026-12-17T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "-0.1%",
+    "forecast": "0.2%",
     "previous": "-4.7%"
   },
   {
@@ -3228,7 +3092,7 @@
     "country": "USD",
     "date": "2026-12-17T10:30:00-05:00",
     "impact": "Low",
-    "forecast": "",
+    "forecast": "-43B",
     "previous": "-23B"
   },
   {
@@ -3372,7 +3236,7 @@
     "country": "USD",
     "date": "2026-12-18T08:30:00-05:00",
     "impact": "Low",
-    "forecast": "-327B",
+    "forecast": "-328B",
     "previous": "-246B"
   },
   {
