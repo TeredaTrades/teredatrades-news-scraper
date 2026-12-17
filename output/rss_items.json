@@ -1,23 +1,131 @@
 {
-  "updated_at": "2026-12-17T16:19:42.324313+00:00",
-  "count": 19,
+  "updated_at": "2026-12-17T20:42:01.078210+00:00",
+  "count": 28,
   "items": [
     {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Fed bids for 4-week bills total $8.2 bln",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9899234/Fed-bids-for-4-week-bills-total-82-bln.aspx?xy=rss",
-      "published": "2026-12-17T16:15:32+00:00",
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published": "2026-12-17T20:30:00+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
+      "title": "FinancialJuice: Friday FX Options Expiries",
+      "summary": "<ul><li><strong>EUR/USD:</strong> 1.1000 (EU8.91b), 1.1500 (EU5.18b), 1.0750 (EU5.13b)</li><li><strong>USD/JPY:</strong> 156.00 ($994m), 145.15 ($960m), 152.00 ($795m)</li><li><strong>EUR/GBP:</strong> 0.8365 (EU2.5b), 0.8425 (EU1.9b), 0.8360 (EU1.9b)</li><li><strong>USD/BRL:</strong> 4.8000 ($1.53b), 5.9000 ($884.8m), 5.7500 ($877.8m)</li><li><strong>AUD/USD:</strong> 0.6800 (AUD1.33b), 0.6700 (A",
+      "link": "https://www.financialjuice.com/News/9899538/Friday-FX-Options-Expiries.aspx?xy=rss",
+      "published": "2026-12-17T20:21:40+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump concludes remarks",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9899211/Kansas-City-Fed-Manufacturing-Actual-20-Forecast---Previous-23.aspx?xy=rss",
-      "published": "2026-12-17T16:00:15+00:00",
+      "link": "https://www.financialjuice.com/News/9899523/Trump-concludes-remarks.aspx?xy=rss",
+      "published": "2026-12-17T20:17:10+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Would veto democrats higher tax proposal.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899520/Trump-Would-veto-democrats-higher-tax-proposal.aspx?xy=rss",
+      "published": "2026-12-17T20:06:14+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: US Energy Secretary Wright: President Trump would 'love to see' more US, Venezuelan and Western Hemisphere oil going to China.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899504/US-Energy-Secretary-Wright-President-Trump-would-love-to-see-more-US-Venezuelan-and-Western-Hemisphere-oil-going-to-China.aspx?xy=rss",
+      "published": "2026-12-17T20:02:18+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump on China: Pact will be extended if we make the right deal.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899500/Trump-on-China-Pact-will-be-extended-if-we-make-the-right-deal.aspx?xy=rss",
+      "published": "2026-12-17T19:56:41+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Think we'll extend China trade pact; expecting to extend it beyond January 10th.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss",
+      "published": "2026-12-17T19:56:29+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899498/Trump-on-meeting-with-Chinas-Xi-Guardrails-would-prevent-violating-rules-and-regulations.aspx?xy=rss",
+      "published": "2026-12-17T19:55:35+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: If China doesn't do AI guardrails, we don't want to.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899497/Trump-If-China-doesnt-do-AI-guardrails-we-dont-want-to.aspx?xy=rss",
+      "published": "2026-12-17T19:55:14+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Have a good relationship with China’s President Xi.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899496/Trump-Have-a-good-relationship-with-Chinas-President-Xi.aspx?xy=rss",
+      "published": "2026-12-17T19:53:09+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump on chips: We have to strengthen up laws.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899495/Trump-on-chips-We-have-to-strengthen-up-laws.aspx?xy=rss",
+      "published": "2026-12-17T19:49:53+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss",
+      "published": "2026-12-17T19:48:51+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Lutnick defended himself very well.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899481/Trump-Lutnick-defended-himself-very-well.aspx?xy=rss",
+      "published": "2026-12-17T19:44:14+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: WATCH LIVE: Trump Speaks",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9899479/WATCH-LIVE-Trump-Speaks.aspx?xy=rss",
+      "published": "2026-12-17T19:39:58+00:00",
       "score": 1
     },
     {
@@ -36,24 +144,6 @@
       "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
       "published": "2026-12-17T16:00:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9899210/Kansas-City-Fed-Composite-Index-Actual-14-Forecast-14-Previous-18.aspx?xy=rss",
-      "published": "2026-12-17T15:58:05+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx?xy=rss",
-      "published": "2026-12-17T15:57:23+00:00",
       "score": 1
     },
     {
@@ -162,15 +252,6 @@
       "summary": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
       "published": "2026-11-12T16:00:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-      "summary": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-      "published": "2026-11-09T21:00:00+00:00",
       "score": 1
     }
   ],
