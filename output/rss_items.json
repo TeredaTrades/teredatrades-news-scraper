@@ -1,41 +1,59 @@
 {
-  "updated_at": "2026-12-17T09:53:16.889928+00:00",
+  "updated_at": "2026-12-17T16:19:42.324313+00:00",
   "count": 19,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat",
+      "title": "FinancialJuice: Fed bids for 4-week bills total $8.2 bln",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9898444/NVIDIA-fallout-prompts-probe-of-FBI-DoJ-by-key-House-Democrat.aspx?xy=rss",
-      "published": "2026-12-17T09:45:35+00:00",
+      "link": "https://www.financialjuice.com/News/9899234/Fed-bids-for-4-week-bills-total-82-bln.aspx?xy=rss",
+      "published": "2026-12-17T16:15:32+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
+      "title": "FinancialJuice: Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9898329/Currency-Strength-Chart-Strongest-AUD-CAD-EUR-JPY-GBP-USD-CHF-NZD--Weakest.aspx?xy=rss",
-      "published": "2026-12-17T08:01:51+00:00",
+      "link": "https://www.financialjuice.com/News/9899211/Kansas-City-Fed-Manufacturing-Actual-20-Forecast---Previous-23.aspx?xy=rss",
+      "published": "2026-12-17T16:00:15+00:00",
+      "score": 1
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "published": "2026-12-17T16:00:00+00:00",
+      "score": 1
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "published": "2026-12-17T16:00:00+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.",
+      "title": "FinancialJuice: Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9898257/Goldman-Sachs-sees-17-peak-to-trough-drop-in-Australia-house-prices.aspx?xy=rss",
-      "published": "2026-12-17T06:59:24+00:00",
+      "link": "https://www.financialjuice.com/News/9899210/Kansas-City-Fed-Composite-Index-Actual-14-Forecast-14-Previous-18.aspx?xy=rss",
+      "published": "2026-12-17T15:58:05+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Goldman Sachs sees 35% chance of Australia recession in next 12 months.",
+      "title": "FinancialJuice: US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9898256/Goldman-Sachs-sees-35-chance-of-Australia-recession-in-next-12-months.aspx?xy=rss",
-      "published": "2026-12-17T06:59:13+00:00",
+      "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx?xy=rss",
+      "published": "2026-12-17T15:57:23+00:00",
       "score": 1
     },
     {
@@ -153,24 +171,6 @@
       "summary": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
       "published": "2026-11-09T21:00:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-      "summary": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-      "published": "2026-11-05T16:00:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-      "summary": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
-      "published": "2026-10-29T20:30:00+00:00",
       "score": 1
     }
   ],
