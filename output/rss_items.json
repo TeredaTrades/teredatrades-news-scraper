@@ -1,68 +1,41 @@
 {
-  "updated_at": "2026-12-21T15:25:58.320232+00:00",
-  "count": 22,
+  "updated_at": "2026-12-21T22:43:00.994243+00:00",
+  "count": 18,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Trump: Iran is losing badly and desperate to surrender, or make a deal - Truth Social",
+      "title": "FinancialJuice: US House approves chips export controls legislation, sends to Trump.",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9903276/Trump-Iran-is-losing-badly-and-desperate-to-surrender-or-make-a-deal---Truth-Social.aspx?xy=rss",
-      "published": "2026-12-21T14:31:33+00:00",
+      "link": "https://www.financialjuice.com/News/9903689/US-House-approves-chips-export-controls-legislation-sends-to-Trump.aspx?xy=rss",
+      "published": "2026-12-21T21:34:16+00:00",
+      "score": 1
+    },
+    {
+      "source": "Federal Reserve",
+      "category": "macro",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published": "2026-12-21T21:00:00+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: MOO Imbalance",
-      "summary": "S&amp;P 500: -71 mln<br />Nasdaq 100: -52 mln<br />Dow 30: -49 mln<br />Mag 7: -30 mln",
-      "link": "https://www.financialjuice.com/News/9903275/MOO-Imbalance.aspx?xy=rss",
-      "published": "2026-12-21T14:30:36+00:00",
+      "title": "FinancialJuice: RBNZ's Governor Breman: I still expect to see inflation slow in 2027.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9903642/RBNZs-Governor-Breman-I-still-expect-to-see-inflation-slow-in-2027.aspx?xy=rss",
+      "published": "2026-12-21T20:51:07+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Credit Agricole on USD - FJElite",
-      "summary": "<div></div><div>The USD outperformed its G10 FX peers again last week. US stocks and rates/yields rose in unison in that period, whereas the USD had rather made the most of its inverted relationship to US equities prior to that. In this context, the expected Santa rally going into year-end may thus not necessarily force the USD to take a break, while the usually negative USD seasonality in Decembe",
-      "link": "https://www.financialjuice.com/News/9903272/Credit-Agricole-on-USD---FJElite.aspx?xy=rss",
-      "published": "2026-12-21T14:23:57+00:00",
-      "score": 3
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: MUFG: Yields still the top threat to AI sentiment - FJElite",
-      "summary": "<div>The US dollar remains stronger against all other G10 currencies on a month-to-date basis with the FOMC rate hike in December and a signal of more to come keeping US Treasury bond yields elevated with the 10-year yield trading close to the 5.00% level. The positive close for US equities on Friday has helped extend the favourable risk sentiment to Asian trading today helped by positive news las",
-      "link": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss",
-      "published": "2026-12-21T14:19:01+00:00",
-      "score": 4
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Meta to begin capping staff AI usage in January - The Information. $META",
+      "title": "FinancialJuice: RBNZ's Governor Breman: Sustained NZ$ weakness may impact inflation.",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9903248/Meta-to-begin-capping-staff-AI-usage-in-January---The-Information-META.aspx?xy=rss",
-      "published": "2026-12-21T14:02:26+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Amazon strikes first AI shopping assistant deal with instinct. $AMZN",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9903245/Amazon-strikes-first-AI-shopping-assistant-deal-with-instinct-AMZN.aspx?xy=rss",
-      "published": "2026-12-21T14:00:32+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Effective Fed Funds Rate 4.14% Dec. 18th vs 4.14% Dec. 17th",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9903242/Effective-Fed-Funds-Rate-414-Dec-18th-vs-414-Dec-17th.aspx?xy=rss",
-      "published": "2026-12-21T14:00:01+00:00",
+      "link": "https://www.financialjuice.com/News/9903641/RBNZs-Governor-Breman-Sustained-NZ-weakness-may-impact-inflation.aspx?xy=rss",
+      "published": "2026-12-21T20:50:51+00:00",
       "score": 1
     },
     {
@@ -189,15 +162,6 @@
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "published": "2026-11-12T17:45:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "summary": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-      "published": "2026-11-12T16:00:00+00:00",
       "score": 1
     }
   ],
