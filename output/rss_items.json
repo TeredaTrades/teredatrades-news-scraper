@@ -1,50 +1,104 @@
 {
-  "updated_at": "2026-12-23T17:19:31.831984+00:00",
-  "count": 20,
+  "updated_at": "2026-12-23T22:03:17.560108+00:00",
+  "count": 26,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Fitch Ratings: North America credit outlook balances AI-led growth and higher rates.",
+      "title": "FinancialJuice: Trump signs US agriculture bill into law",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9906401/Fitch-Ratings-North-America-credit-outlook-balances-AI-led-growth-and-higher-rates.aspx",
-      "published": "2026-12-23T17:18:24+00:00",
+      "link": "https://www.financialjuice.com/News/9906654/Trump-signs-US-agriculture-bill-into-law.aspx?xy=rss",
+      "published": "2026-12-23T22:02:29+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA",
+      "title": "FinancialJuice: Trump: Taking out more oil from the Hormuz Strait than before the war",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9906400/Senator-asks-if-Nvidia-received-tax-breaks-on-Megaspeed-sales-NVDA.aspx",
-      "published": "2026-12-23T17:18:11+00:00",
+      "link": "https://www.financialjuice.com/News/9906646/Trump-Taking-out-more-oil-from-the-Hormuz-Strait-than-before-the-war.aspx?xy=rss",
+      "published": "2026-12-23T21:48:26+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: US Senator Blumenthal sends letters to CEOs of Meta, Google, OpenAI and SpaceX, warning against whistleblower retaliation. $META $GOOGL $SPCX",
+      "title": "FinancialJuice: Trump: We'll be exporting chips at a little lower level",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9906378/US-Senator-Blumenthal-sends-letters-to-CEOs-of-Meta-Google-OpenAI-and-SpaceX-warning-against-whistleblower-retaliation-META-GOOGL-SPCX.aspx",
-      "published": "2026-12-23T17:15:06+00:00",
-      "score": 2
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9906353/ASML-plans-lobbying-push-against-US-AI-chip-bill-that-targeted-Nvidia---CNBC-NVDA-ASML.aspx",
-      "published": "2026-12-23T16:35:51+00:00",
+      "link": "https://www.financialjuice.com/News/9906633/Trump-Well-be-exporting-chips-at-a-little-lower-level.aspx?xy=rss",
+      "published": "2026-12-23T21:45:57+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-4.624%",
+      "title": "FinancialJuice: Trump on China Agreement: We will have some positive \"increases\".",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9906319/US-to-sell-70-bln-5-Year-Notes-on-December-28-to-settle-on-December-31-5-Year-Notes-auction-on-Dec-28-could-lead-to-unscheduled-reopening-of-7-Year-Notes-if-high-yield-at-auction-is-between-4500-4624.aspx",
-      "published": "2026-12-23T16:01:09+00:00",
+      "link": "https://www.financialjuice.com/News/9906632/Trump-on-China-Agreement-We-will-have-some-positive-increases.aspx?xy=rss",
+      "published": "2026-12-23T21:38:26+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Both sides will avoid further escalation during six-month US-China trade truce extension.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9906631/Trump-Both-sides-will-avoid-further-escalation-during-six-month-US-China-trade-truce-extension.aspx?xy=rss",
+      "published": "2026-12-23T21:38:03+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: The stock market has gone up since Lutnick testified.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9906630/Trump-The-stock-market-has-gone-up-since-Lutnick-testified.aspx?xy=rss",
+      "published": "2026-12-23T21:32:40+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: China has agreed to more purchases of farm products",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9906615/Trump-China-has-agreed-to-more-purchases-of-farm-products.aspx?xy=rss",
+      "published": "2026-12-23T21:24:35+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Iran is at the ‘end of the line’.",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9906614/Trump-Iran-is-at-the-end-of-the-line.aspx?xy=rss",
+      "published": "2026-12-23T21:23:22+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump Participates in Signing Time - WATCH LIVE",
+      "summary": "",
+      "link": "https://www.financialjuice.com/News/9906613/Trump-Participates-in-Signing-Time---WATCH-LIVE.aspx?xy=rss",
+      "published": "2026-12-23T21:23:04+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: MOC Imbalance",
+      "summary": "S&amp;P 500: +56 mln<br />Nasdaq 100: -46 mln<br />Dow 30: +165 mln<br />Mag 7: +259 mln",
+      "link": "https://www.financialjuice.com/News/9906585/MOC-Imbalance.aspx?xy=rss",
+      "published": "2026-12-23T20:50:31+00:00",
+      "score": 1
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Thursday FX Option Expiries",
+      "summary": "<div><div><ul dir=\"ltr\"><li><strong>USD/JPY:</strong> 156.00 ($489.2m), 157.75 ($300m), 159.50 ($300m)</li> <li><strong>USD/CAD:</strong> 1.4700 ($914.6m), 1.4500 ($528.4m), 1.4450 ($476.6m)</li> <li><strong>USD/CNY:</strong> 6.7500 ($518.9m), 6.6715 ($350m)</li> </ul></div></div>",
+      "link": "https://www.financialjuice.com/News/9906570/Thursday-FX-Option-Expiries.aspx?xy=rss",
+      "published": "2026-12-23T20:20:55+00:00",
       "score": 1
     },
     {
