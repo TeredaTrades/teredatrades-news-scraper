@@ -1,86 +1,50 @@
 {
-  "updated_at": "2026-12-23T03:08:55.838776+00:00",
-  "count": 24,
+  "updated_at": "2026-12-23T10:03:41.247610+00:00",
+  "count": 20,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BOJ minutes: members agreed central bank must focus on stabilizing core inflation around target",
+      "title": "FinancialJuice: Goldman Sachs: Euro Area December Inflation - FJElite",
+      "summary": "<div>We expect Euro area headline HICP inflation to move broadly sideways at 3.66%yoy in December compared to 3.65%yoy in November and core HICP inflation to go up to 2.53%yoy in the flash release to be published on Wednesday, 6 January. We see services inflation ticking up to 3.16%yoy, and core goods inflation increasing to 1.34%yoy, and year-over-year energy inflation likely ticking down to 16.9",
+      "link": "https://www.financialjuice.com/News/9905895/Goldman-Sachs-Euro-Area-December-Inflation---FJElite.aspx?xy=rss",
+      "published": "2026-12-23T09:35:43+00:00",
+      "score": 2
+    },
+    {
+      "source": "FinancialJuice",
+      "category": "news",
+      "title": "FinancialJuice: Trump: Chip exports legislation would “likely cause a large-scale trade war, and worse.” - WSJ.",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9905352/BOJ-minutes-members-agreed-central-bank-must-focus-on-stabilizing-core-inflation-around-target.aspx?xy=rss",
-      "published": "2026-12-22T23:54:23+00:00",
+      "link": "https://www.financialjuice.com/News/9905881/Trump-Chip-exports-legislation-would-likely-cause-a-large-scale-trade-war-and-worse---WSJ.aspx?xy=rss",
+      "published": "2026-12-23T09:17:56+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation",
+      "title": "FinancialJuice: Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else - WSJ.",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9905350/BOJ-minutes-one-member-says-policy-rate-now-within-estimated-neutral-range-must-consider-risk-future-hikes-could-impact-underlying-inflation.aspx?xy=rss",
-      "published": "2026-12-22T23:53:22+00:00",
+      "link": "https://www.financialjuice.com/News/9905867/Trump-US-should-only-be-shielding-Blackwell-and-future-elite-chips-should-sell-China-everything-else---WSJ.aspx?xy=rss",
+      "published": "2026-12-23T09:16:13+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BOJ minutes: members agree central bank should keep raising interest rates",
+      "title": "FinancialJuice: ECB's Simkus: Concerned about rate of inflation in Eurozone.",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9905349/BOJ-minutes-members-agree-central-bank-should-keep-raising-interest-rates.aspx?xy=rss",
-      "published": "2026-12-22T23:52:26+00:00",
+      "link": "https://www.financialjuice.com/News/9905828/ECBs-Simkus-Concerned-about-rate-of-inflation-in-Eurozone.aspx?xy=rss",
+      "published": "2026-12-23T08:35:07+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited",
+      "title": "FinancialJuice: Currency Strength Chart: Strongest: USD, JPY, CHF, EUR, AUD, CAD, GBP, NZD - Weakest",
       "summary": "",
-      "link": "https://www.financialjuice.com/News/9905347/BOJ-minutes-some-members-see-no-need-for-consecutive-rate-hikes-as-risk-of-wage-inflation-spiral-rising-is-limited.aspx?xy=rss",
-      "published": "2026-12-22T23:51:44+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump: will back Israel if it acts against Hamas for failing to disarm",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9905331/Trump-will-back-Israel-if-it-acts-against-Hamas-for-failing-to-disarm.aspx?xy=rss",
-      "published": "2026-12-22T23:39:50+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump: Handling of Hamas will be up to Eisenkot",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9905330/Trump-Handling-of-Hamas-will-be-up-to-Eisenkot.aspx?xy=rss",
-      "published": "2026-12-22T23:38:46+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump: Syria wants Israel to leave its territory",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9905329/Trump-Syria-wants-Israel-to-leave-its-territory.aspx?xy=rss",
-      "published": "2026-12-22T23:37:53+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump: believes Israel will return territory to Syria",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9905328/Trump-believes-Israel-will-return-territory-to-Syria.aspx?xy=rss",
-      "published": "2026-12-22T23:37:19+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump: believes Saudi Arabia is near joining Abraham Accords",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9905327/Trump-believes-Saudi-Arabia-is-near-joining-Abraham-Accords.aspx?xy=rss",
-      "published": "2026-12-22T23:36:49+00:00",
+      "link": "https://www.financialjuice.com/News/9905792/Currency-Strength-Chart-Strongest-USD-JPY-CHF-EUR-AUD-CAD-GBP-NZD---Weakest.aspx?xy=rss",
+      "published": "2026-12-23T08:01:09+00:00",
       "score": 1
     },
     {
