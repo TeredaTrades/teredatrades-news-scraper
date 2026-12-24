@@ -1,117 +1,5 @@
 [
   {
-    "title": "Consumer Confidence",
-    "country": "JPY",
-    "date": "2026-12-02T00:00:00-05:00",
-    "impact": "Low",
-    "forecast": "34.6",
-    "previous": "35.0"
-  },
-  {
-    "title": "CPI m/m",
-    "country": "CHF",
-    "date": "2026-12-02T02:30:00-05:00",
-    "impact": "High",
-    "forecast": "-0.2%",
-    "previous": "0.2%"
-  },
-  {
-    "title": "French Gov Budget Balance",
-    "country": "EUR",
-    "date": "2026-12-02T02:45:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-159.2B"
-  },
-  {
-    "title": "Spanish Unemployment Change",
-    "country": "EUR",
-    "date": "2026-12-02T03:00:00-05:00",
-    "impact": "Low",
-    "forecast": "14.2K",
-    "previous": "43.1K"
-  },
-  {
-    "title": "ECB President Lagarde Speaks",
-    "country": "EUR",
-    "date": "2026-12-02T03:40:00-05:00",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Italian Monthly Unemployment Rate",
-    "country": "EUR",
-    "date": "2026-12-02T04:00:00-05:00",
-    "impact": "Low",
-    "forecast": "6.3%",
-    "previous": "6.3%"
-  },
-  {
-    "title": "Unemployment Rate",
-    "country": "EUR",
-    "date": "2026-12-02T05:00:00-05:00",
-    "impact": "Low",
-    "forecast": "6.5%",
-    "previous": "6.5%"
-  },
-  {
-    "title": "MPC Member Mann Speaks",
-    "country": "GBP",
-    "date": "2026-12-02T05:05:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "ADP Non-Farm Employment Change",
-    "country": "USD",
-    "date": "2026-12-02T08:15:00-05:00",
-    "impact": "Low",
-    "forecast": "80K",
-    "previous": "86K"
-  },
-  {
-    "title": "Crude Oil Inventories",
-    "country": "USD",
-    "date": "2026-12-02T10:30:00-05:00",
-    "impact": "Low",
-    "forecast": "1.0M",
-    "previous": "1.1M"
-  },
-  {
-    "title": "ANZ Commodity Prices m/m",
-    "country": "NZD",
-    "date": "2026-12-02T19:00:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "0.6%"
-  },
-  {
-    "title": "Goods Trade Balance",
-    "country": "AUD",
-    "date": "2026-12-02T19:30:00-05:00",
-    "impact": "Low",
-    "forecast": "1.55B",
-    "previous": "2.83B"
-  },
-  {
-    "title": "RatingDog Services PMI",
-    "country": "CNY",
-    "date": "2026-12-02T20:45:00-05:00",
-    "impact": "Low",
-    "forecast": "50.7",
-    "previous": "50.8"
-  },
-  {
-    "title": "10-y Bond Auction",
-    "country": "JPY",
-    "date": "2026-12-02T22:35:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "2.77|3.2"
-  },
-  {
     "title": "Spanish Services PMI",
     "country": "EUR",
     "date": "2026-12-03T03:15:00-05:00",
@@ -2722,6 +2610,14 @@
   {
     "title": "BOJ Gov Ueda Speaks",
     "country": "JPY",
+    "date": "2026-12-23T22:44:00-05:00",
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "BOJ Gov Ueda Speaks",
+    "country": "JPY",
     "date": "2026-12-23T23:35:00-05:00",
     "impact": "High",
     "forecast": "",
@@ -2814,6 +2710,14 @@
     "impact": "Holiday",
     "forecast": "",
     "previous": ""
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date": "2026-12-25T02:02:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%"
   },
   {
     "title": "Italian Bank Holiday",
