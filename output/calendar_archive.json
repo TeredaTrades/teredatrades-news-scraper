@@ -1,133 +1,5 @@
 [
   {
-    "title": "Spanish Services PMI",
-    "country": "EUR",
-    "date": "2026-12-03T03:15:00-05:00",
-    "impact": "Low",
-    "forecast": "56.1",
-    "previous": "57.2"
-  },
-  {
-    "title": "Italian Services PMI",
-    "country": "EUR",
-    "date": "2026-12-03T03:45:00-05:00",
-    "impact": "Low",
-    "forecast": "51.8",
-    "previous": "52.0"
-  },
-  {
-    "title": "French Final Services PMI",
-    "country": "EUR",
-    "date": "2026-12-03T03:50:00-05:00",
-    "impact": "Low",
-    "forecast": "46.6",
-    "previous": "46.6"
-  },
-  {
-    "title": "German Final Services PMI",
-    "country": "EUR",
-    "date": "2026-12-03T03:55:00-05:00",
-    "impact": "Low",
-    "forecast": "54.0",
-    "previous": "54.0"
-  },
-  {
-    "title": "ECB President Lagarde Speaks",
-    "country": "EUR",
-    "date": "2026-12-03T04:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Final Services PMI",
-    "country": "EUR",
-    "date": "2026-12-03T04:00:00-05:00",
-    "impact": "Low",
-    "forecast": "51.2",
-    "previous": "51.2"
-  },
-  {
-    "title": "Final Services PMI",
-    "country": "GBP",
-    "date": "2026-12-03T04:30:00-05:00",
-    "impact": "Low",
-    "forecast": "52.0",
-    "previous": "52.0"
-  },
-  {
-    "title": "PPI m/m",
-    "country": "EUR",
-    "date": "2026-12-03T05:00:00-05:00",
-    "impact": "Low",
-    "forecast": "1.5%",
-    "previous": "2.5%"
-  },
-  {
-    "title": "French 10-y Bond Auction",
-    "country": "EUR",
-    "date": "2026-12-03T05:18:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-  },
-  {
-    "title": "Challenger Job Cuts y/y",
-    "country": "USD",
-    "date": "2026-12-03T05:30:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-71.3%"
-  },
-  {
-    "title": "Labor Productivity q/q",
-    "country": "CAD",
-    "date": "2026-12-03T08:30:00-05:00",
-    "impact": "Low",
-    "forecast": "-0.3%",
-    "previous": "1.0%"
-  },
-  {
-    "title": "Unemployment Claims",
-    "country": "USD",
-    "date": "2026-12-03T08:30:00-05:00",
-    "impact": "Low",
-    "forecast": "192K",
-    "previous": "189K"
-  },
-  {
-    "title": "Final Services PMI",
-    "country": "USD",
-    "date": "2026-12-03T09:45:00-05:00",
-    "impact": "Low",
-    "forecast": "54.7",
-    "previous": "54.7"
-  },
-  {
-    "title": "ISM Services PMI",
-    "country": "USD",
-    "date": "2026-12-03T10:00:00-05:00",
-    "impact": "Medium",
-    "forecast": "54.6",
-    "previous": "54.5"
-  },
-  {
-    "title": "Factory Orders m/m",
-    "country": "USD",
-    "date": "2026-12-03T10:00:00-05:00",
-    "impact": "Low",
-    "forecast": "0.4%",
-    "previous": "1.8%"
-  },
-  {
-    "title": "Natural Gas Storage",
-    "country": "USD",
-    "date": "2026-12-03T10:30:00-05:00",
-    "impact": "Low",
-    "forecast": "-22B",
-    "previous": "-24B"
-  },
-  {
     "title": "French Industrial Production m/m",
     "country": "EUR",
     "date": "2026-12-04T02:45:00-05:00",
@@ -2734,6 +2606,14 @@
     "impact": "Holiday",
     "forecast": "",
     "previous": ""
+  },
+  {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date": "2026-12-25T04:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%"
   },
   {
     "title": "Bank Holiday",
