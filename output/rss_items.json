@@ -1,68 +1,23 @@
 {
-  "updated_at": "2026-12-29T17:33:37.217818+00:00",
-  "count": 22,
+  "updated_at": "2026-12-29T22:51:34.039277+00:00",
+  "count": 16,
   "items": [
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9910698/Nvidia-chip-customers-increasingly-willing-to-discuss-Google-and-Advanced-Micro-Devices-as-alternatives---Source-NVDA-AMD-GOOGL.aspx?xy=rss",
-      "published": "2026-12-29T17:01:28+00:00",
-      "score": 2
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9910697/Alphabets-Google-expects-to-match-Nvidia-chip-production-volumes-in-2027---Sources-GOOGL-NVDA.aspx?xy=rss",
-      "published": "2026-12-29T17:01:09+00:00",
-      "score": 2
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss",
-      "published": "2026-12-29T15:54:16+00:00",
+      "title": "FinancialJuice: MOC Imbalance",
+      "summary": "S&amp;P 500: +2717 mln<br />Nasdaq 100: +1587 mln<br />Dow 30: +830 mln<br />Mag 7: +824 mln",
+      "link": "https://www.financialjuice.com/News/9910875/MOC-Imbalance.aspx?xy=rss",
+      "published": "2026-12-29T20:50:31+00:00",
       "score": 1
     },
     {
       "source": "FinancialJuice",
       "category": "news",
-      "title": "FinancialJuice: MOO Imbalance",
-      "summary": "S&amp;P 500: -23 mln<br />Nasdaq 100: -13 mln<br />Dow 30: +16 mln<br />Mag 7: +9 mln",
-      "link": "https://www.financialjuice.com/News/9910541/MOO-Imbalance.aspx?xy=rss",
-      "published": "2026-12-29T14:30:35+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9910520/Google-On-December-24th-and-25th-2026-Google-experienced-a-cyber-intrusion-into-a-standalone-cloud-testing-environment-hosting-Gemini-models-GOOGL.aspx?xy=rss",
-      "published": "2026-12-29T14:14:44+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th $GOOGL",
-      "summary": "<ul><li>No customer or training data accessed.</li></ul>",
-      "link": "https://www.financialjuice.com/News/9910519/Google-Unauthorized-exfiltration-from-a-testing-environment-Security-teams-saw-cyber-intrusion-Dec-24th-and-25th-GOOGL.aspx?xy=rss",
-      "published": "2026-12-29T14:14:09+00:00",
-      "score": 1
-    },
-    {
-      "source": "FinancialJuice",
-      "category": "news",
-      "title": "FinancialJuice: Effective Fed Funds Rate 4.14% Dec. 28 vs 4.14% Dec. 24.",
-      "summary": "",
-      "link": "https://www.financialjuice.com/News/9910504/Effective-Fed-Funds-Rate-414-Dec-28-vs-414-Dec-24.aspx?xy=rss",
-      "published": "2026-12-29T13:59:57+00:00",
+      "title": "FinancialJuice: Wednesday FX Options Expiries",
+      "summary": "<ul><li><strong>USD/BRL:</strong> 6.0000 ($2.82b), 5.8500 ($1.81b), 6.2000 ($1.8b)</li><li><strong>EUR/USD:</strong> 1.0865 (EU602.5m), 1.0940 (EU541.1m), 1.0815 (EU516m)</li><li><strong>AUD/USD:</strong> 0.6675 (AUD599.2m), 0.6490 (AUD590.8m), 0.6710 (AUD466.5m)</li><li><strong>USD/JPY:</strong> 163.00 ($361.1m)</li><li><strong>USD/CAD:</strong> 1.4405 ($493.9m), 1.4300 ($449m), 1.3955 ($405m)</l",
+      "link": "https://www.financialjuice.com/News/9910856/Wednesday-FX-Options-Expiries.aspx?xy=rss",
+      "published": "2026-12-29T20:21:22+00:00",
       "score": 1
     },
     {
@@ -189,15 +144,6 @@
       "summary": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
       "published": "2026-11-12T18:30:00+00:00",
-      "score": 1
-    },
-    {
-      "source": "Federal Reserve",
-      "category": "macro",
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "published": "2026-11-12T17:45:00+00:00",
       "score": 1
     }
   ],
